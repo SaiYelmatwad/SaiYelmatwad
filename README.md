@@ -17,7 +17,7 @@ Outside of work, I'm interested in following the developments of science, explor
 - **GSSoC '24 Extended:** Selected Contributor (Oct 2024) — 1-month open-source program by GirlScript Foundation.
 ## Selected projects
  
-- **[TablePulse AI](https://github.com/SaiYelmatwad/TablePulse-AI):** B2B restaurant revenue intelligence & table occupancy SaaS platform.
+- **[Tala](https://github.com/SaiYelmatwad/tala):** B2B restaurant revenue intelligence & table occupancy SaaS platform.
 - **[Stellwerk](https://github.com/SaiYelmatwad/Stellwerk):** Zero-trust AI agent decision and control plane featuring YAML policy gating.
 - **[SkyOps](https://github.com/SaiYelmatwad/SkyOps):** Distributed airport operations and flight scheduling platform with thread-safe concurrency.
   
