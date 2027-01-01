@@ -8,7 +8,7 @@ I enjoy exploring new technologies, understanding systems deeply, and building s
 
 I'm fascinated by large-scale, high-impact products.
 
-Outside of work, I'm interested in following the developments of science, exploring aviation, and expressing my creativity through **[art](https://portfolio-kohl-kappa-31.vercel.app)**.
+Outside of work, I'm interested in physics rabbit holes and building small simulations or code experiments on the side, exploring aviation, and expressing my creativity through **[art](https://portfolio-kohl-kappa-31.vercel.app)**.
 
 #### Let's connect!
    [<img alt="Medium" src="https://img.shields.io/badge/Medium-%23000000.svg?&style=for-the-badge&logo=Medium&logoColor=white" />](https://medium.com/@_saiiiiy)
